@@ -13,7 +13,7 @@ package org.rosterleague.common;
 
 import java.io.Serial;
 import java.io.Serializable;
-
+//
 
 public class LeagueDetails implements Serializable {
     @Serial
